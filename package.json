@@ -40,7 +40,7 @@
   },
   "dependencies": {
     "@optimizely/react-sdk": "^2.5.0",
-    "@topcoder-platform/tc-auth-lib": "https://codeload.github.com/topcoder-platform/tc-auth-lib/tar.gz/56996006ee5918b3e77fc5a8ab005ae738b4de12",
+    "@topcoder-platform/tc-auth-lib": "https://codeload.github.com/topcoder-platform/tc-auth-lib/tar.gz/2f636b0882a7612cd8567dccf18acee63c431eaa",
     "aos": "^2.3.4",
     "atob": "^2.1.1",
     "babel-runtime": "^6.26.0",
